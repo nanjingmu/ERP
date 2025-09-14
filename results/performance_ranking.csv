@@ -1,0 +1,15 @@
+Rank,Model,Configuration,MAE,MSE,R2_Score,Performance_Category,Comments
+1,Transformer,Non-Sentiment,0.0067,0.000072,0.894,Excellent,Best overall MAE and MSE
+2,Transformer,Sentiment-Augmented,0.0072,0.000087,0.942,Excellent,Highest R² score achieved
+3,TimesNet,Non-Sentiment,0.0188,0.000738,0.759,Very Good,Second best MAE
+4,TimesNet,Sentiment-Augmented,0.0206,0.000886,0.718,Good,Slight degradation with sentiment
+5,LSTM,Non-Sentiment,0.0239,0.00133,0.858,Good,High R² with good MAE
+6,LSTM,Sentiment-Augmented,0.0251,0.00147,0.847,Good,Minimal degradation with sentiment
+7,GRU,Sentiment-Augmented,0.0306,0.00217,0.733,Good,Dramatic improvement from non-sentiment
+8,Random Forest,Non-Sentiment,0.0350,0.00280,0.7003,Moderate,Stable baseline performance
+9,Random Forest,Sentiment-Augmented,0.0352,0.00285,0.7017,Moderate,Minimal change with sentiment
+10,GRU,Non-Sentiment,0.0370,0.00333,0.433,Poor,Low R² indicates poor fit
+11,CNN,Non-Sentiment,0.0420,0.00346,0.663,Moderate,Better than sentiment version
+12,CNN,Sentiment-Augmented,0.0443,0.00370,0.646,Moderate,Degraded performance with sentiment
+13,RNN,Sentiment-Augmented,0.0451,0.00387,0.488,Poor,Improved but still high error
+14,RNN,Non-Sentiment,0.0489,0.00484,0.239,Very Poor,Worst overall performance

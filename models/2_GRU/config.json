@@ -1,0 +1,43 @@
+{
+    "model": {
+        "layers": [
+            {
+                "type": "gru",
+                "neurons": 100,
+                "input_timesteps": 49,
+                "input_dim": 3,
+                "return_seq": true
+            },
+            {
+                "type": "dropout",
+                "rate": 0.2
+            },
+            {
+                "type": "gru",
+                "neurons": 100,
+                "return_seq": true
+            },
+            {
+                "type": "gru",
+                "neurons": 100,
+                "return_seq": true
+            },
+            {
+                "type": "gru",
+                "neurons": 100,
+                "return_seq": false
+            },
+            {
+                "type": "dropout",
+                "rate": 0.2
+            },
+            {
+                "type": "dense",
+                "neurons": 1,
+                "activation": "linear"
+            }
+        ],
+        "loss": "mse",
+        "optimizer": "adam"
+    }
+}

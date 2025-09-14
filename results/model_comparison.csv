@@ -1,0 +1,15 @@
+Model,Configuration,MAE,MSE,R2_Score
+Random Forest,Non-Sentiment,0.0350,0.00280,0.7003
+Random Forest,Sentiment-Augmented,0.0352,0.00285,0.7017
+CNN,Non-Sentiment,0.0420,0.00346,0.663
+CNN,Sentiment-Augmented,0.0443,0.00370,0.646
+GRU,Non-Sentiment,0.0370,0.00333,0.433
+GRU,Sentiment-Augmented,0.0306,0.00217,0.733
+LSTM,Non-Sentiment,0.0239,0.00133,0.858
+LSTM,Sentiment-Augmented,0.0251,0.00147,0.847
+RNN,Non-Sentiment,0.0489,0.00484,0.239
+RNN,Sentiment-Augmented,0.0451,0.00387,0.488
+TimesNet,Non-Sentiment,0.0188,0.000738,0.759
+TimesNet,Sentiment-Augmented,0.0206,0.000886,0.718
+Transformer,Non-Sentiment,0.0067,0.000072,0.894
+Transformer,Sentiment-Augmented,0.0072,0.000087,0.942

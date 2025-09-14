@@ -1,0 +1,20 @@
+{
+    "model": {
+        "n_estimators": 100,
+        "max_depth": 10,
+        "min_samples_split": 5,
+        "min_samples_leaf": 2,
+        "random_state": 42
+    },
+    "data": {
+        "sequence_length": 49,
+        "features": 3,
+        "feature_names": ["Close", "Volume", "Scaled_sentiment"],
+        "target": "Close_next"
+    },
+    "training": {
+        "test_size": 0.15,
+        "validation_split": 0.1,
+        "normalize_features": true
+    }
+}

@@ -1,0 +1,39 @@
+{
+    "model": {
+        "layers": [
+            {
+                "type": "cnn",
+                "neurons": 64,
+                "kernel_size": 3,
+                "input_timesteps": 49,
+                "input_dim": 3
+            },
+            {
+                "type": "cnn",
+                "neurons": 32,
+                "kernel_size": 3
+            },
+            {
+                "type": "cnn",
+                "neurons": 32,
+                "kernel_size": 3
+            },
+            {
+                "type": "cnn",
+                "neurons": 32,
+                "kernel_size": 3
+            },
+            {
+                "type": "dropout",
+                "rate": 0.2
+            },
+            {
+                "type": "dense",
+                "neurons": 1,
+                "activation": "linear"
+            }
+        ],
+        "loss": "mse",
+        "optimizer": "adam"
+    }
+}

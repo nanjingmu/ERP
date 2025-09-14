@@ -1,0 +1,45 @@
+{
+    "model": {
+        "input_timesteps": 49,
+        "input_dim": 3,
+        "layers": [
+            {
+                "type": "timesnet_block",
+                "filters": 32,
+                "kernel_sizes": [3, 5, 7]
+            },
+            {
+                "type": "dropout",
+                "rate": 0.2
+            },
+            {
+                "type": "timesnet_block",
+                "filters": 64,
+                "kernel_sizes": [3, 5]
+            },
+            {
+                "type": "dropout",
+                "rate": 0.2
+            },
+            {
+                "type": "global_pool"
+            },
+            {
+                "type": "dense",
+                "neurons": 50,
+                "activation": "relu"
+            },
+            {
+                "type": "dropout",
+                "rate": 0.2
+            },
+            {
+                "type": "dense",
+                "neurons": 1,
+                "activation": "linear"
+            }
+        ],
+        "loss": "mse",
+        "optimizer": "adam"
+    }
+}
